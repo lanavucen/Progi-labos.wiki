@@ -6,6 +6,7 @@
 
 ##### Tim: <TG08.4>
 ##### Bitange i princeze
+##### Članovi i pozicije:
 
 ##### Nastavnik: Vlado Sruk
 
