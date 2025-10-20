@@ -7,6 +7,20 @@
 ##### Tim: <TG08.4>
 ##### Bitange i princeze
 ##### Članovi i pozicije:
+> Lana Vučen - voditelj, frontend, dizajn
+>
+> Mihaela Novak - dokumentacija
+> 
+> Zvonimir Stracenski - frontend, dizajn
+> 
+> Jan Volenec - backend, baza podataka
+>
+> Mislav Putarek - backend, baza podataka
+>
+> Andrija Janušić - backend, baza podataka
+>
+> Nikola Šimunić - dokumentacija
+
 
 ##### Nastavnik: Vlado Sruk
 
