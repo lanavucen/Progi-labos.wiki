@@ -19,7 +19,7 @@
 >
 > Andrija Janušić - backend, baza podataka
 >
-> Nikola Šimunić - dokumentacija
+> Nikola Simunić - dokumentacija
 
 
 ##### Nastavnik: Vlado Sruk
