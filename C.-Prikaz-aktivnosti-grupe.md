@@ -2,7 +2,7 @@
 # Dnevnik sastajanja
 
 1. sastanak
-* Datum: u ovom formatu: 15. listopada 2025.
+* Datum: 15. listopada 2025.
 * Prisustvovali: L. Vučen, M. Novak, Z. Stracenski, J. Volenec, M. Putarek, A. Janušić, N. Simunić
 * Teme sastanka:
 > * raspodjela poslova na frontend, backend i dokumentaciju
@@ -10,7 +10,7 @@
 > * kreiran GitHub repozitorij
 
 2. sastanak
-* Datum: u ovom formatu: 22. listopada 2025.
+* Datum: 22. listopada 2025.
 * Prisustvovali: L. Vučen, M. Novak, Z. Stracenski, J. Volenec, M. Putarek
 * Teme sastanka:
 > * učinjen osvrt na dosadašnji napredak
