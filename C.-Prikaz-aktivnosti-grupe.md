@@ -12,10 +12,10 @@
 # Plan rada
 | Tjedan |             Rad na projektu                          |   Odgovorni članovi  |
 | ------ |      ----------------------------------------        | -------------------- |
-|   2.   | uspostava komunikacije među članovima                | L.V.                 |
+|   2.   | uspostava komunikacije među članovima                | Z.S., L.V.                 |
 |   3.   | stvaranje GitHub repozitorija                        | L.V., M.N.           |
-|   4.   | raspisivanje funkcijskih i nefunkcijskih zahtjeva    |                      |
-|        | dokumentacija                                        | M.N.                 |
+|   4.   | raspisivanje funkcijskih i nefunkcijskih zahtjeva    | M.N.                     |
+|        | dokumentacija                                        | M.N., N.S.                |
 |   5.   |                                                      |                      |
 
 # Tablica aktivnosti
