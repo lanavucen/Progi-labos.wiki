@@ -9,6 +9,14 @@
 > * kreirana grupa za komunikaciju među članovima na WhatsAppu/Discordu
 > * kreiran GitHub repozitorij
 
+2. sastanak
+* Datum: u ovom formatu: 22. listopada 2025.
+* Prisustvovali: L. Vučen, M. Novak, Z. Stracenski, J. Volenec, M. Putarek
+* Teme sastanka:
+> * učinjen osvrt na dosadašnji napredak
+> * dogovoreni koraci za daljnji razvoj aplikacije
+
+
 # Plan rada
 | Tjedan |             Rad na projektu                          |   Odgovorni članovi  |
 | ------ |      ----------------------------------------        | -------------------- |
