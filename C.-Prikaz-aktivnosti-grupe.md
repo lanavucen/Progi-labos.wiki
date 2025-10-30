@@ -36,7 +36,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | ZADATAK                              | L.V. | M.N. | Z.S. | J.V. | M.P. | A.J. | N.S. |
 | ------------------------------------ | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | Upravljanje projektom                |      |      |      |      |      |      |      |
-| Opis projektnog zadatka              |      |      |      |      |      |      |      |
+| Opis projektnog zadatka              |      |      |      |      |      |      |   6   |
 | Funkcionalni zahtjevi                |      |  5    |      |      |      |      |      |
 | Opis pojedinih obrazaca              |      |      |      |      |      |      |      |
 | Dijagram obrazaca                    |      |      |      |      |      |      |      |
