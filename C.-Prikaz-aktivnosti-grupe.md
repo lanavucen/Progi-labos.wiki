@@ -24,7 +24,8 @@
 |   3.   | stvaranje GitHub repozitorija                        | L.V., M.N.           |
 |   4.   | raspisivanje funkcijskih i nefunkcijskih zahtjeva    | M.N.                     |
 |        | dokumentacija                                        | M.N., N.S.                |
-|   5.   |                                                      |                      |
+|   5.   | specifikacija zahtjeva                               | M.N.                      |
+|   6.   |                                                      |                       |
 
 # Tablica aktivnosti
 
