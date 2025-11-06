@@ -37,12 +37,12 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | ZADATAK                              | L.V. | M.N. | Z.S. | J.V. | M.P. | A.J. | N.S. |
 | ------------------------------------ | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | Upravljanje projektom                |      |      |      |      |      |      |      |
-| Opis projektnog zadatka              |      |      |      |      |      |      |   6   |
-| Funkcionalni zahtjevi                |      |  5    |      |      |      |      |      |
-| Opis pojedinih obrazaca              |      |  2    |      |      |      |      |      |
-| Dijagram obrazaca                    |      |  7    |      |      |      |      |      |
-| Sekvencijski dijagrami               |      |  8    |      |      |      |      |      |
-| Opis ostalih zahtjeva                |      |  1    |      |      |      |      |      |
+| Opis projektnog zadatka              |      |      |      |      |      |      |  6   |
+| Funkcionalni zahtjevi                |      |   5  |      |      |      |      |      |
+| Opis pojedinih obrazaca              |      |   2  |      |      |      |      |      |
+| Dijagram obrazaca                    |      |   7  |      |      |      |      |      |
+| Sekvencijski dijagrami               |      |   8  |      |      |      |      |      |
+| Opis ostalih zahtjeva                |      |   1  |      |      |      |      |      |
 | Arhitektura i dizajn sustava         |      |      |      |      |      |      |      |
 | Baza podataka                        |      |      |      |      |      |      |      |
 | Dijagram razreda                     |      |      |      |      |      |      |      |
@@ -56,10 +56,10 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dnevnik sastajanja                   |      |      |      |      |      |      |      |
 | Zaključak i budući rad               |      |      |      |      |      |      |      |
 | Popis literature                     |      |      |      |      |      |      |      |                
-| npr. izrada početne stranice         |      |      |      |      |      |      |      |
-| npr. izrada baze podataka            |      |      |      |      |      |      |      |
-| npr. spajanje s bazom podataka       |      |      |      |      |      |      |      |
-| npr. izrada prezentacije             |      |      |      |      |      |      |      |
+| izrada početne stranice              |      |      |  18  |      |      |      |      |
+| izrada baze podataka                 |      |      |      |      |      |      |      |
+| spajanje s bazom podataka            |      |      |      |      |      |      |      |
+| izrada prezentacije                  |      |      |      |      |      |      |      |
 
 
 # Dijagram pregleda promjena 
