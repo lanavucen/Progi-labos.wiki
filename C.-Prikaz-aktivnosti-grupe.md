@@ -56,7 +56,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dnevnik sastajanja                   |      |      |      |      |      |      |      |
 | Zaključak i budući rad               |      |      |      |      |      |      |      |
 | Popis literature                     |      |      |      |      |      |      |      |                
-| izrada početne stranice              |      |      |  23  |      |      |      |      |
+| izrada početne stranice              |      |      |  27  |      |      |      |      |
 | izrada baze podataka                 |      |      |      |      |      |      |      |
 | spajanje s bazom podataka            |      |      |      |      |      |      |      |
 | izrada prezentacije                  |      |      |      |      |      |      |      |
