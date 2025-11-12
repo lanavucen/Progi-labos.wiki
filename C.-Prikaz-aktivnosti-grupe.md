@@ -59,6 +59,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | izrada baze podataka                 |      |      |      |   2  |      |      |      |
 | spajanje s bazom podataka            |      |      |      |   4  |      |      |      |
 | izrada prezentacije                  |      |      |      |      |      |      |      |
+| Razvoj backend funkcionalnosti       |      |      |      |      |      |  11  |      |
 
 
 # Dijagram pregleda promjena 
