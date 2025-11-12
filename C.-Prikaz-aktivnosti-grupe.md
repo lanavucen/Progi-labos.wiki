@@ -20,12 +20,11 @@
 # Plan rada
 | Tjedan |             Rad na projektu                          |   Odgovorni članovi  |
 | ------ |      ----------------------------------------        | -------------------- |
-|   2.   | uspostava komunikacije među članovima                | Z.S., L.V.                 |
+|   2.   | uspostava komunikacije među članovima                | Z.S., L.V.           |
 |   3.   | stvaranje GitHub repozitorija                        | L.V., M.N.           |
-|   4.   | raspisivanje funkcijskih i nefunkcijskih zahtjeva    | M.N.                     |
-|        | dokumentacija                                        | M.N., N.S.                |
-|   5.   | specifikacija zahtjeva                               | M.N.                      |
-|   6.   |                                                      |                       |
+|   4.   | raspisivanje funkcijskih i nefunkcijskih zahtjeva    | M.N.                 |
+|   5.   | dokumentacija                                        | M.N., N.S.           |
+|   6.   | specifikacija zahtjeva                               | M.N.                 |
 
 # Tablica aktivnosti
 
@@ -36,29 +35,29 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 | ZADATAK                              | L.V. | M.N. | Z.S. | J.V. | M.P. | A.J. | N.S. |
 | ------------------------------------ | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| Upravljanje projektom                |   3   |      |      |      |      |      |      |
+| Upravljanje projektom                |   3  |      |      |      |      |      |      |
 | Opis projektnog zadatka              |      |      |      |      |      |      |  6   |
 | Funkcionalni zahtjevi                |      |   5  |      |      |      |      |      |
 | Opis pojedinih obrazaca              |      |   2  |      |      |      |      |      |
 | Dijagram obrazaca                    |      |   7  |      |      |      |      |      |
 | Sekvencijski dijagrami               |      |   8  |      |      |      |      |      |
 | Opis ostalih zahtjeva                |      |   1  |      |      |      |      |      |
-| Arhitektura i dizajn sustava         |   15   |      |      |      |      |      |      |
-| Baza podataka                        |      |      |      |      |      |      |      |
+| Arhitektura i dizajn sustava         |  15  |      |      |      |      |      |      |
+| Baza podataka                        |      |      |      |   3  |      |      |      |
 | Dijagram razreda                     |      |      |      |      |      |      |      |
 | Dijagram stanja                      |      |      |      |      |      |      |      |
 | Dijagram aktivnosti                  |      |      |      |      |      |      |      |
 | Dijagram komponenti                  |      |      |      |      |      |      |      |
-| Korištene tehnologije i alati        |   5   |      |      |      |      |      |      |
-| Ispitivanje programskog rješenja     |    1  |      |      |      |      |      |      |
+| Korištene tehnologije i alati        |   5  |      |      |   5  |      |      |      |
+| Ispitivanje programskog rješenja     |   1  |      |      |   3  |      |      |      |
 | Dijagram razmještaja                 |      |      |      |      |      |      |      |
-| Upute za puštanje u pogon            |      |      |      |      |      |      |      |
+| Upute za puštanje u pogon            |      |      |      |   2  |      |      |      |
 | Dnevnik sastajanja                   |      |      |      |      |      |      |      |
 | Zaključak i budući rad               |      |      |      |      |      |      |      |
 | Popis literature                     |      |      |      |      |      |      |      |                
-| izrada početne stranice              |   15   |      |  27  |      |      |      |      |
-| izrada baze podataka                 |      |      |      |      |      |      |      |
-| spajanje s bazom podataka            |      |      |      |      |      |      |      |
+| izrada početne stranice              |  15  |      |  27  |      |      |      |      |
+| izrada baze podataka                 |      |      |      |   2  |      |      |      |
+| spajanje s bazom podataka            |      |      |      |   4  |      |      |      |
 | izrada prezentacije                  |      |      |      |      |      |      |      |
 
 
