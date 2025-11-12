@@ -43,23 +43,23 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Sekvencijski dijagrami               |      |   8  |      |      |      |      |      |
 | Opis ostalih zahtjeva                |      |   1  |      |      |      |      |      |
 | Arhitektura i dizajn sustava         |  15  |      |      |      |      |      |      |
-| Baza podataka                        |      |      |      |   3  |      |      |      |
+| Baza podataka                        |      |      |      |   2  |      |      |      |
 | Dijagram razreda                     |      |      |      |      |      |      |      |
 | Dijagram stanja                      |      |      |      |      |      |      |      |
 | Dijagram aktivnosti                  |      |      |      |      |      |      |      |
 | Dijagram komponenti                  |      |      |      |      |      |      |      |
 | Korištene tehnologije i alati        |   5  |      |      |   5  |      |      |      |
-| Ispitivanje programskog rješenja     |   1  |      |      |   3  |      |      |      |
+| Ispitivanje programskog rješenja     |   1  |      |      |   2  |      |      |      |
 | Dijagram razmještaja                 |      |      |      |      |      |      |      |
 | Upute za puštanje u pogon            |      |      |      |   2  |      |      |      |
 | Dnevnik sastajanja                   |      |      |      |      |      |      |      |
 | Zaključak i budući rad               |      |      |      |      |      |      |      |
 | Popis literature                     |      |      |      |      |      |      |      |                
 | izrada početne stranice              |  15  |      |  27  |      |      |      |      |
-| izrada baze podataka                 |      |      |      |   2  |      |      |      |
+| izrada baze podataka                 |      |      |      |   1  |      |      |      |
 | spajanje s bazom podataka            |      |      |      |   4  |      |      |      |
 | izrada prezentacije                  |      |      |      |      |      |      |      |
-| Razvoj backend funkcionalnosti       |      |      |      |      |      |  11  |      |
+| Razvoj backend funkcionalnosti       |      |      |      |  15  |      |  11  |      |
 
 
 # Dijagram pregleda promjena 
