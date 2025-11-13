@@ -57,9 +57,10 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Popis literature                     |      |      |      |      |      |      |      |                
 | izrada početne stranice              |  15  |      |  27  |      |      |      |      |
 | izrada baze podataka                 |      |      |      |   1  |      |      |      |
-| spajanje s bazom podataka            |      |      |      |   4  |      |      |      |
+| spajanje s bazom podataka            |      |      |   1  |   4  |      |      |      |
 | izrada prezentacije                  |      |      |      |      |      |      |      |
-| Razvoj backend funkcionalnosti       |      |      |      |  15  |  16  |  11  |      |
+| Razvoj backend funkcionalnosti       |      |      |   2  |  15  |  16  |  11  |      |
+| Deployment                           |      |      |   3  |      |      |      |      |
 
 
 # Dijagram pregleda promjena 
