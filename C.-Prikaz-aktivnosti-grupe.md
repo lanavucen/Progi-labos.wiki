@@ -60,11 +60,11 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram stanja                      |      |      |      |      |      |      |  1   |
 | Dijagram aktivnosti                  |      |      |      |      |      |      |      |
 | Dijagram komponenti                  |      |      |      |      |      |      |      |
-| Korištene tehnologije i alati        |   5  |      |   5  |      |      |      |      |
-| Ispitivanje programskog rješenja     |   1  |      |   2  |      |      |      |      |
+| Korištene tehnologije i alati        |   5  |      |      |   5  |      |      |      |
+| Ispitivanje programskog rješenja     |   1  |      |      |   2  |      |      |      |
 | Dijagram razmještaja                 |      |      |      |      |      |      |      |
-| Upute za puštanje u pogon            |      |      |   2  |      |      |      |      |
-| Dnevnik sastajanja                   |      |  2    |      |      |      |      |      |
+| Upute za puštanje u pogon            |      |      |   2  |   2  |      |      |      |
+| Dnevnik sastajanja                   |      |  2   |      |      |      |      |      |
 | Zaključak i budući rad               |      |      |      |      |      |      |      |
 | Popis literature                     |      |      |      |      |      |      |      |                
 | Izrada početne stranice              |  15  |      |  27  |      |      |      |      |
