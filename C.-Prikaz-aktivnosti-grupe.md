@@ -54,7 +54,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram obrazaca                    |      |   7  |      |      |      |      |      |
 | Sekvencijski dijagrami               |      |   8  |      |      |      |      |      |
 | Opis ostalih zahtjeva                |      |   1  |      |      |      |      |      |
-| Arhitektura i dizajn sustava         |   15 |      |      |      |      |      |  8   |
+| Arhitektura i dizajn sustava         |      |      |      |      |      |      |  8   |
 | Baza podataka                        |      |      |   2  |      |      |      |  4   |
 | Dijagram razreda                     |      |      |      |      |      |      |  6   |
 | Dijagram stanja                      |      |      |      |      |      |      |  1   |
@@ -67,12 +67,13 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dnevnik sastajanja                   |      |  2    |      |      |      |      |      |
 | Zaključak i budući rad               |      |      |      |      |      |      |      |
 | Popis literature                     |      |      |      |      |      |      |      |                
-| izrada početne stranice              |  15  |      |  27  |      |      |      |      |
-| izrada baze podataka                 |      |      |      |   1  |      |      |      |
-| spajanje s bazom podataka            |      |      |   1  |   4  |      |      |      |
-| izrada prezentacije                  |      |      |      |      |      |      |      |
-| razvoj backend funkcionalnosti       |      |      |   2  |   15 |   16 |   11 |      |
-| postavljanje na javni poslužitelj    |      |      |   5  |      |      |      |      |
+| Izrada početne stranice              |  15  |      |  27  |      |      |      |      |
+| Izrada baze podataka                 |      |      |      |   1  |      |      |      |
+| Spajanje s bazom podataka            |      |      |   1  |   4  |      |      |      |
+| Izrada prezentacije                  |      |      |      |      |      |      |      |
+| Razvoj backend funkcionalnosti       |      |      |   2  |   15 |   16 |   11 |      |
+| Postavljanje na javni poslužitelj    |      |      |   5  |      |      |      |      |
+| Razvoj frontenda i dizajna stranice  |  15  |      |      |      |      |      |      |
 
 
 # Dijagram pregleda promjena 
