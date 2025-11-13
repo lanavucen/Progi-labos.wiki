@@ -46,7 +46,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Arhitektura i dizajn sustava         |      |      |      |      |      |      |  8   |
 | Baza podataka                        |      |      |      |      |      |      |  4   |
 | Dijagram razreda                     |      |      |      |      |      |      |  6   |
-| Dijagram stanja                      |      |      |      |      |      |      |      |
+| Dijagram stanja                      |      |      |      |      |      |      |  1   |
 | Dijagram aktivnosti                  |      |      |      |      |      |      |      |
 | Dijagram komponenti                  |      |      |      |      |      |      |      |
 | Korištene tehnologije i alati        |      |      |      |      |      |      |      |
