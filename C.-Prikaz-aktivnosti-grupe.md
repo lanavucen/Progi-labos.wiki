@@ -36,30 +36,32 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 | ZADATAK                              | L.V. | M.N. | Z.S. | J.V. | M.P. | A.J. | N.S. |
 | ------------------------------------ | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| Upravljanje projektom                |      |      |      |      |      |      |      |
+| Upravljanje projektom                |   3  |      |      |      |      |      |      |
 | Opis projektnog zadatka              |      |      |      |      |      |      |  6   |
 | Funkcionalni zahtjevi                |      |   5  |      |      |      |      |      |
 | Opis pojedinih obrazaca              |      |   2  |      |      |      |      |      |
 | Dijagram obrazaca                    |      |   7  |      |      |      |      |      |
 | Sekvencijski dijagrami               |      |   8  |      |      |      |      |      |
 | Opis ostalih zahtjeva                |      |   1  |      |      |      |      |      |
-| Arhitektura i dizajn sustava         |      |      |      |      |      |      |  8   |
-| Baza podataka                        |      |      |      |      |      |      |  4   |
+| Arhitektura i dizajn sustava         |   15 |      |      |      |      |      |  8   |
+| Baza podataka                        |      |      |   2  |      |      |      |  4   |
 | Dijagram razreda                     |      |      |      |      |      |      |  6   |
 | Dijagram stanja                      |      |      |      |      |      |      |  1   |
 | Dijagram aktivnosti                  |      |      |      |      |      |      |      |
 | Dijagram komponenti                  |      |      |      |      |      |      |      |
-| Korištene tehnologije i alati        |      |      |      |      |      |      |      |
-| Ispitivanje programskog rješenja     |      |      |      |      |      |      |      |
+| Korištene tehnologije i alati        |   5  |      |   5  |      |      |      |      |
+| Ispitivanje programskog rješenja     |   1  |      |   2  |      |      |      |      |
 | Dijagram razmještaja                 |      |      |      |      |      |      |      |
-| Upute za puštanje u pogon            |      |      |      |      |      |      |      |
+| Upute za puštanje u pogon            |      |      |   2  |      |      |      |      |
 | Dnevnik sastajanja                   |      |      |      |      |      |      |      |
 | Zaključak i budući rad               |      |      |      |      |      |      |      |
 | Popis literature                     |      |      |      |      |      |      |      |                
-| izrada početne stranice              |      |      |  27  |      |      |      |      |
-| izrada baze podataka                 |      |      |      |      |      |      |      |
-| spajanje s bazom podataka            |      |      |      |      |      |      |      |
+| izrada početne stranice              |  15  |      |  27  |      |      |      |      |
+| izrada baze podataka                 |      |      |      |   1  |      |      |      |
+| spajanje s bazom podataka            |      |      |   1  |   4  |      |      |      |
 | izrada prezentacije                  |      |      |      |      |      |      |      |
+| razvoj backend funkcionalnosti       |      |      |   2  |   15 |   16 |   11 |      |
+| postavljanje na javni poslužitelj    |      |      |   5  |      |      |      |      |
 
 
 # Dijagram pregleda promjena 
