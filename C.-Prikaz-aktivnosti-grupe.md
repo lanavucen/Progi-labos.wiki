@@ -27,12 +27,16 @@
 # Plan rada
 | Tjedan |             Rad na projektu                          |   Odgovorni članovi  |
 | ------ |      ----------------------------------------        | -------------------- |
-|   2.   | uspostava komunikacije među članovima                | Z.S., L.V.                 |
+|   2.   | uspostava komunikacije među članovima                | Z.S., L.V.           |
 |   3.   | stvaranje GitHub repozitorija                        | L.V., M.N.           |
-|   4.   | raspisivanje funkcijskih i nefunkcijskih zahtjeva    | M.N.                     |
-|        | dokumentacija                                        | M.N., N.S.                |
-|   5.   | specifikacija zahtjeva                               | M.N.                      |
+|   4.   | raspisivanje funkcijskih i nefunkcijskih zahtjeva    | M.N.                 |
+|        | dokumentacija                                        | M.N., N.S.           |
+|   4.   | razvoj prvih verzija frontenda                       | Z.S., L.V.           |
+|   5.   | specifikacija zahtjeva                               | M.N.                 |
+|   5.   | razvoj prvih verzija frontenda                       | Z.S., L.V.           |
+|   5.   | razvoj prvih verzija backenda                        | J.V.                 |
 |   6.   | arhitektura i dizajn sustava, baza podataka, dijagram razreda, dio dijagrama stanja | N.S.                     |
+|   6.   | razvoj funkcijskih i nefunkcijskih zahtjeva backenda | J.V., M.P., A.J.     |
 
 # Tablica aktivnosti
 
