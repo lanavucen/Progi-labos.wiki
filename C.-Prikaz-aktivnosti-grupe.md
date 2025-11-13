@@ -17,7 +17,7 @@
 > * dogovoreni koraci za daljnji razvoj aplikacije
 
 3. sastanak
-* Datum: 13.11.2025.
+* Datum: 13. listopada 2025.
 * Prisustvovali: L. Vučen, M. Novak, Z. Stracenski, J. Volenec, A. Janušić
 * Teme sastanka:
 > * detaljan pregled ostvarenih funkcionalnosti aplikacije te dogovor oko poboljšanja
