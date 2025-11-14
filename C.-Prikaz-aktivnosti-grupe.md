@@ -71,8 +71,8 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Izrada baze podataka                 |      |      |      |   1  |      |      |      |
 | Spajanje s bazom podataka            |      |      |   1  |   4  |      |      |      |
 | Izrada prezentacije                  |      |      |      |      |      |      |      |
-| Razvoj backend funkcionalnosti       |      |      |   2  |   15 |   16 |   11 |      |
-| Postavljanje na javni poslužitelj    |      |      |   5  |      |      |      |      |
+| Razvoj backend funkcionalnosti       |      |      |   2  |  15  |   16 |   11 |      |
+| Postavljanje na javni poslužitelj    |      |      |   5  |   8  |      |      |      |
 | Razvoj frontenda i dizajna stranice  |  15  |      |      |      |      |      |      |
 
 
