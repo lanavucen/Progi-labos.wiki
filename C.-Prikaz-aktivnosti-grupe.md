@@ -23,6 +23,13 @@
 > * detaljan pregled ostvarenih funkcionalnosti aplikacije te dogovor oko poboljšanja
 > * detaljan pregled dokumentacije
 
+4. sastanak
+* Datum: 11. prosinca 2025.
+* Prisustvovali: L. Vučen, Z. Stracenski, J. Volenec, M. Putarek, A. Janušić, N. Simunić
+* Teme sastanka:
+> * evaluacija dosadašnjeg rada (1. predaja)
+> * plan za poboljšanje baze podataka
+
 
 # Plan rada
 | Tjedan |             Rad na projektu                          |   Odgovorni članovi  |
