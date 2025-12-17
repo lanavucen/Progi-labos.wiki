@@ -27,7 +27,7 @@
 * Datum: 11. prosinca 2025.
 * Prisustvovali: L. Vučen, Z. Stracenski, J. Volenec, M. Putarek, A. Janušić, N. Simunić
 * Teme sastanka:
-> * evaluacija dosadašnjeg rada (1. predaja)
+> * evaluacija dosadašnjeg rada (prva predaja)
 > * plan za poboljšanje baze podataka
 
 
