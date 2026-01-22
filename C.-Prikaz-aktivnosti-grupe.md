@@ -30,6 +30,13 @@
 > * evaluacija dosadašnjeg rada (prva predaja)
 > * plan za poboljšanje baze podataka
 
+5. sastanak
+* Datum: 15. siječnja 2026.
+* Prisustvovali: L. Vučen, M. Novak, Z. Stracenski, J. Volenec, M. Putarek, A. Janušić, N. Simunić
+* Teme sastanka:
+> * komentiranje skoro završene aplikacije
+> * finalna podjela posla i postavljanje krajnjih rokova
+
 
 # Plan rada
 | Tjedan |             Rad na projektu                          |   Odgovorni članovi  |
