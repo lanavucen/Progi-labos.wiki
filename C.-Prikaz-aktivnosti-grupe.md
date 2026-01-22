@@ -51,6 +51,12 @@
 |   5.   | razvoj prvih verzija backenda                        | J.V.                 |
 |   6.   | arhitektura i dizajn sustava, baza podataka, dijagram razreda, dio dijagrama stanja | N.S.                     |
 |   6.   | razvoj funkcijskih i nefunkcijskih zahtjeva backenda | J.V., M.P., A.J.     |
+|   7.   | objava na javni poslužitelj | J.V.     |
+|   10.   | razvoj funkcijskih i nefunkcijskih zahtjeva backenda | J.V., M.P., A.J.     |
+|   11.   | razvoj funkcijskih i nefunkcijskih zahtjeva backenda | J.V., M.P., A.J.     |
+|   11.   | api, razvoj zadnjih funkcionalnosti | J.V., M.P., A.J.     |
+|   12.   | razvoj konačne verzije frontenda| L.V.     |
+|   12.   | testiranje aplikacije i svih funkcionalnosti | J.V., L.V    |
 
 # Tablica aktivnosti
 
