@@ -66,11 +66,6 @@
 
 # Tablica aktivnosti
 
-_**Kontinuirano osvježavanje!!**_
-
-Napomena: Doprinose u aktivnostima treba navesti u **satima** po članovima grupe po
-aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu komponentu!
-
 | ZADATAK                              | L.V. | M.N. | Z.S. | J.V. | M.P. | A.J. | N.S. |
 | ------------------------------------ | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | Dokumentacija                |   1  | 40     |      |      |      |      |  30    |
@@ -114,8 +109,13 @@ na stavku Contributors.
 
 # Kjučni izazovi i rješenja
 
-* Zaključno
-* Opis izazova: Glavni izazovi tijekom projekta (npr. kašnjenje u razvoju, tehnički problemi).
-* Rješenja: Način na koji su izazovi riješeni, kao i naučene lekcije koje su doprinijele napretku tima.
+### Glavni izazovi
+- kašnjenje s realizacijom zadataka
+- nedostatak adekvatnih znanja u razvoju pojedinih dijelova aplikacije
+### Rješenja
+- maksimalno pridržavanje rokova i kontinuiran rad
+- osobno usavršavanje u pojedinim područjima
+
+Tijekom rada na razvoju aplikacije FlipMemo naučili smo da su brza i otvorena komunikacija uz savjestan i odgovoran pristup zadatku ključne stavke svakog uspješnog projekta.
 
 
