@@ -68,7 +68,7 @@
 
 | ZADATAK                              | L.V. | M.N. | Z.S. | J.V. | M.P. | A.J. | N.S. |
 | ------------------------------------ | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| Dokumentacija                |   1  | 40     |      |      |      |      |  30    |
+| Dokumentacija                |   1  | 35     |      |      |      |      |  30    |
 | Dizajn i frontend                |   25  |      |   20   |      |      |      |      |
 | Backend i baza podataka                |     |      |   10   |   50   |   20   |   15   |      |
 | Upravljanje projektom                |   3  |      |      |      |      |      |      |
@@ -101,11 +101,13 @@
 
 
 # Dijagram pregleda promjena 
-
-Prenijeti dijagram pregleda promjena nad datotekama projekta. Potrebno je na kraju
-projekta generirane grafove s githuba prenijeti u ovo poglavlje dokumentacije. Dijagrami
-za vlastiti projekt se mogu preuzeti s github.com stranice, u izborniku Repository, pritiskom
-na stavku Contributors.
+<img width="1200" height="256" alt="zvonimir-stracenski&#39;s Commits" src="https://github.com/user-attachments/assets/0c5edd9c-91eb-4ce1-a7d2-0940af678665" />
+<img width="1200" height="256" alt="JanVolenec&#39;s Commits" src="https://github.com/user-attachments/assets/180fd655-cf98-4ffb-bfc6-27b578608878" />
+<img width="1200" height="256" alt="mihaelanovak&#39;s Commits" src="https://github.com/user-attachments/assets/6fcddb66-5dfa-4c2d-a0a0-3f2726839f75" />
+<img width="1200" height="256" alt="lanavucen&#39;s Commits" src="https://github.com/user-attachments/assets/287cdd61-9739-40f8-a03f-1b45cbf6528a" />
+<img width="1200" height="256" alt="MislavPutarek&#39;s Commits" src="https://github.com/user-attachments/assets/e170c661-b50c-4e7a-b964-a30de404822a" />
+<img width="1200" height="256" alt="Andrija-Janusic&#39;s Commits" src="https://github.com/user-attachments/assets/cf13f1ac-b47c-4dc7-87a5-a8af9d0d3df6" />
+<img width="1200" height="256" alt="nsimu-bit&#39;s Commits" src="https://github.com/user-attachments/assets/9b4e5d9d-c25c-401c-8c6c-3ff65de851c9" />
 
 # Kjučni izazovi i rješenja
 
