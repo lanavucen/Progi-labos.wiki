@@ -56,7 +56,7 @@
 |   11.   | razvoj funkcijskih i nefunkcijskih zahtjeva backenda | J.V., M.P., A.J.     |
 |   11.   | api, razvoj zadnjih funkcionalnosti | J.V., M.P., A.J.     |
 |   12.   | razvoj konačne verzije frontenda| L.V.     |
-|   12.   | testiranje aplikacije i svih funkcionalnosti | J.V., L.V    |
+|   12.   | izrada prezentacije | L.V    |
 
 # Tablica aktivnosti
 
