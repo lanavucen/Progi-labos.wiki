@@ -30,6 +30,13 @@
 > * evaluacija dosadašnjeg rada (prva predaja)
 > * plan za poboljšanje baze podataka
 
+5. sastanak
+* Datum: 15. siječnja 2026.
+* Prisustvovali: L. Vučen, M. Novak, Z. Stracenski, J. Volenec, M. Putarek, A. Janušić, N. Simunić
+* Teme sastanka:
+> * komentiranje skoro završene aplikacije
+> * finalna podjela posla i postavljanje krajnjih rokova
+
 
 # Plan rada
 | Tjedan |             Rad na projektu                          |   Odgovorni članovi  |
@@ -44,6 +51,12 @@
 |   5.   | razvoj prvih verzija backenda                        | J.V.                 |
 |   6.   | arhitektura i dizajn sustava, baza podataka, dijagram razreda, dio dijagrama stanja | N.S.                     |
 |   6.   | razvoj funkcijskih i nefunkcijskih zahtjeva backenda | J.V., M.P., A.J.     |
+|   7.   | objava na javni poslužitelj | J.V.     |
+|   10.   | razvoj funkcijskih i nefunkcijskih zahtjeva backenda | J.V., M.P., A.J.     |
+|   11.   | razvoj funkcijskih i nefunkcijskih zahtjeva backenda | J.V., M.P., A.J.     |
+|   11.   | api, razvoj zadnjih funkcionalnosti | J.V., M.P., A.J.     |
+|   12.   | razvoj konačne verzije frontenda| L.V.     |
+|   12.   | izrada prezentacije | L.V    |
 
 # Tablica aktivnosti
 
@@ -54,6 +67,9 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 | ZADATAK                              | L.V. | M.N. | Z.S. | J.V. | M.P. | A.J. | N.S. |
 | ------------------------------------ | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| Dokumentacija                |   1  |      |    35  |      |      |      |  30    |
+| Dizajn i frontend                |   25  |      |   20   |      |      |      |      |
+| Backend i baza podataka                |     |      |   10   |   50   |   20   |   15   |      |
 | Upravljanje projektom                |   3  |      |      |      |      |      |      |
 | Opis projektnog zadatka              |      |      |      |      |      |      |  6   |
 | Funkcionalni zahtjevi                |      |   5  |      |      |      |      |      |
@@ -61,14 +77,14 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram obrazaca                    |      |   7  |      |      |      |      |      |
 | Sekvencijski dijagrami               |      |   8  |      |      |      |      |      |
 | Opis ostalih zahtjeva                |      |   1  |      |      |      |      |      |
-| Arhitektura i dizajn sustava         |      |      |      |      |      |      |  8   |
+| Arhitektura i dizajn sustava         |      |      |      |      |      |      |  10  |
 | Baza podataka                        |      |      |   2  |      |      |      |  4   |
-| Dijagram razreda                     |      |      |      |      |      |      |  6   |
+| Dijagram razreda                     |      |      |      |      |      |      |  10  |
 | Dijagram stanja                      |      |      |      |      |      |      |  1   |
 | Dijagram aktivnosti                  |      |      |      |      |      |      |      |
 | Dijagram komponenti                  |      |      |      |      |      |      |      |
 | Korištene tehnologije i alati        |   5  |      |      |   5  |      |      |      |
-| Ispitivanje programskog rješenja     |   1  |      |      |   2  |      |      |      |
+| Ispitivanje programskog rješenja     |   1  |      |      |   2  |      |      |   4  |
 | Dijagram razmještaja                 |      |      |      |      |      |      |      |
 | Upute za puštanje u pogon            |      |      |   2  |   2  |      |      |      |
 | Dnevnik sastajanja                   |      |  2   |      |      |      |      |      |
