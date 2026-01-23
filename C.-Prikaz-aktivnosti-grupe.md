@@ -74,14 +74,14 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Dijagram obrazaca                    |      |   7  |      |      |      |      |      |
 | Sekvencijski dijagrami               |      |   8  |      |      |      |      |      |
 | Opis ostalih zahtjeva                |      |   1  |      |      |      |      |      |
-| Arhitektura i dizajn sustava         |      |      |      |      |      |      |  8   |
+| Arhitektura i dizajn sustava         |      |      |      |      |      |      |  10  |
 | Baza podataka                        |      |      |   2  |      |      |      |  4   |
-| Dijagram razreda                     |      |      |      |      |      |      |  6   |
+| Dijagram razreda                     |      |      |      |      |      |      |  10  |
 | Dijagram stanja                      |      |      |      |      |      |      |  1   |
 | Dijagram aktivnosti                  |      |      |      |      |      |      |      |
 | Dijagram komponenti                  |      |      |      |      |      |      |      |
 | Korištene tehnologije i alati        |   5  |      |      |   5  |      |      |      |
-| Ispitivanje programskog rješenja     |   1  |      |      |   2  |      |      |      |
+| Ispitivanje programskog rješenja     |   1  |      |      |   2  |      |      |   4  |
 | Dijagram razmještaja                 |      |      |      |      |      |      |      |
 | Upute za puštanje u pogon            |      |      |   2  |   2  |      |      |      |
 | Dnevnik sastajanja                   |      |  2   |      |      |      |      |      |
