@@ -11,7 +11,7 @@
 |0.9 | Osvježena arhitektura sustava | N.S.|  23.1.2026|
 |10 | Dodano ispitivanje programskog rješenja | N.S.|  23.1.2026|
 |11 | Dodane upute za puštanje u pogon | N.S.|  23.1.2026|
-|12 | Posljednje uređivanje dokumentacije | N.S.|  23.1.2026|
+|12 | Posljednje uređivanje dokumentacije | M.N.|  23.1.2026|
 
 
 
