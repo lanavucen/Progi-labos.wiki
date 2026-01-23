@@ -8,4 +8,5 @@
 4. RapidAPI, https://rapidapi.com/
 5. Render, https://render.com/
 6. Node, https://react.dev
+7. Free Dictionary API, https://dictionaryapi.dev
 
