@@ -56,7 +56,13 @@
 |   11.   | razvoj funkcijskih i nefunkcijskih zahtjeva backenda | J.V., M.P., A.J.     |
 |   11.   | api, razvoj zadnjih funkcionalnosti | J.V., M.P., A.J.     |
 |   12.   | razvoj konačne verzije frontenda| L.V.     |
-|   12.   | izrada prezentacije | L.V    |
+|   12.   | izrada prezentacije | L.V.    |
+|   12.   | konačna inačica dokumentacije | M.N.    |
+|   12.   | dijagram arhitekture sustava, ispitivanje rada sustava, upute za pokretanje | N.S.    |
+|   12.   | dijagram komponenti i razmještaja, korištene platforme, zaključak| M.N.   |
+
+
+
 
 # Tablica aktivnosti
 
@@ -67,7 +73,7 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 | ZADATAK                              | L.V. | M.N. | Z.S. | J.V. | M.P. | A.J. | N.S. |
 | ------------------------------------ | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
-| Dokumentacija                |   1  |      |    35  |      |      |      |  30    |
+| Dokumentacija                |   1  | 35     |      |      |      |      |  30    |
 | Dizajn i frontend                |   25  |      |   20   |      |      |      |      |
 | Backend i baza podataka                |     |      |   10   |   50   |   20   |   15   |      |
 | Upravljanje projektom                |   3  |      |      |      |      |      |      |
@@ -81,15 +87,15 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 | Baza podataka                        |      |      |   2  |      |      |      |  4   |
 | Dijagram razreda                     |      |      |      |      |      |      |  10  |
 | Dijagram stanja                      |      |      |      |      |      |      |  1   |
-| Dijagram aktivnosti                  |      |      |      |      |      |      |      |
-| Dijagram komponenti                  |      |      |      |      |      |      |      |
+| Dijagram aktivnosti                  |      |      |      |      |      |      | 3     |
+| Dijagram komponenti                  |      |    8  |      |      |      |      |      |
 | Korištene tehnologije i alati        |   5  |      |      |   5  |      |      |      |
 | Ispitivanje programskog rješenja     |   1  |      |      |   2  |      |      |   4  |
-| Dijagram razmještaja                 |      |      |      |      |      |      |      |
+| Dijagram razmještaja                 |      |  8    |      |      |      |      |      |
 | Upute za puštanje u pogon            |      |      |   2  |   2  |      |      |      |
 | Dnevnik sastajanja                   |      |  2   |      |      |      |      |      |
-| Zaključak i budući rad               |      |      |      |      |      |      |      |
-| Popis literature                     |      |      |      |      |      |      |      |                
+| Zaključak i budući rad               |      |    1  |      |      |      |      |      |
+| Popis literature                     |      |   2   |      |      |      |      |      |                
 | Izrada početne stranice              |  15  |      |  27  |      |      |      |      |
 | Izrada baze podataka                 |      |      |      |   1  |      |      |      |
 | Spajanje s bazom podataka            |      |      |   1  |   4  |      |      |      |
