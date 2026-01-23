@@ -67,6 +67,9 @@ aktivnosti. Potrebno je navesti koliko je sati koja osoba uložila u pojedinu ko
 
 | ZADATAK                              | L.V. | M.N. | Z.S. | J.V. | M.P. | A.J. | N.S. |
 | ------------------------------------ | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
+| Dokumentacija                |   1  |      |    35  |      |      |      |  30    |
+| Dizajn i frontend                |   25  |      |   20   |      |      |      |      |
+| Backend i baza podataka                |     |      |   10   |   50   |   20   |   15   |      |
 | Upravljanje projektom                |   3  |      |      |      |      |      |      |
 | Opis projektnog zadatka              |      |      |      |      |      |      |  6   |
 | Funkcionalni zahtjevi                |      |   5  |      |      |      |      |      |
