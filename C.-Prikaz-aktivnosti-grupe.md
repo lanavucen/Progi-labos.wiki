@@ -103,7 +103,7 @@
 # Dijagram pregleda promjena 
 <img width="1200" height="256" alt="zvonimir-stracenski&#39;s Commits" src="https://github.com/user-attachments/assets/0c5edd9c-91eb-4ce1-a7d2-0940af678665" />
 <img width="1200" height="256" alt="JanVolenec&#39;s Commits" src="https://github.com/user-attachments/assets/180fd655-cf98-4ffb-bfc6-27b578608878" />
-<img width="1200" height="256" alt="mihaelanovak&#39;s Commits" src="https://github.com/user-attachments/assets/6fcddb66-5dfa-4c2d-a0a0-3f2726839f75" />
+<img width="1200" height="256" alt="mihaelanovak&#39;s Commits" src="https://github.com/user-attachments/assets/b86caada-90bf-4acb-9c7c-07b2ea75d979" />
 <img width="1200" height="256" alt="lanavucen&#39;s Commits" src="https://github.com/user-attachments/assets/287cdd61-9739-40f8-a03f-1b45cbf6528a" />
 <img width="1200" height="256" alt="MislavPutarek&#39;s Commits" src="https://github.com/user-attachments/assets/e170c661-b50c-4e7a-b964-a30de404822a" />
 <img width="1200" height="256" alt="Andrija-Janusic&#39;s Commits" src="https://github.com/user-attachments/assets/cf13f1ac-b47c-4dc7-87a5-a8af9d0d3df6" />
